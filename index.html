@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tarjeta Interactiva | Odontologica Henners</title>
+    <meta
+      name="description"
+      content="Tarjeta de presentación interactiva de Odontologica Henners de la Dra. Ana Paola Henners Chavarria."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Allura&family=Inter:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="sparkles" aria-hidden="true"></div>
+
+    <main class="layout">
+      <section class="intro" aria-label="Presentación de la clínica">
+        <p class="headline">vuelve <span>Sonreír</span><br />Te esperamos</p>
+
+        <h1>
+          ODONTOLOGICA
+          <span>HENNERS</span>
+        </h1>
+
+        <p class="doctor">Dra. Ana Paola Henners Chavarria</p>
+        <p class="subtitle">Odontología integral con atención cálida y personalizada.</p>
+      </section>
+
+      <section class="card" aria-label="Tarjeta de contacto interactiva">
+        <div class="avatar" role="img" aria-label="Identidad visual Odontologica Henners">OH</div>
+
+        <div class="contact-grid">
+          <a href="tel:+59170050967" class="info-item" aria-label="Llamar para agendar cita">
+            <strong>Agendar citas</strong>
+            <span>+591 70050967</span>
+          </a>
+
+          <a
+            href="https://maps.app.goo.gl/RQPZCdpWADthkUdYA"
+            target="_blank"
+            rel="noreferrer"
+            class="info-item"
+            aria-label="Abrir ubicación en Google Maps"
+          >
+            <strong>Ubicación GPS</strong>
+            <span>Ver consultorio</span>
+          </a>
+        </div>
+
+        <div class="actions">
+          <a class="btn primary" href="https://wa.me/59170050967" target="_blank" rel="noreferrer">
+            Agendar por WhatsApp
+          </a>
+
+          <a
+            class="btn secondary"
+            href="https://www.instagram.com/Odontologica.Henners"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Instagram
+          </a>
+
+          <a
+            class="btn secondary"
+            href="https://www.tiktok.com/odontologica.henners"
+            target="_blank"
+            rel="noreferrer"
+          >
+            TikTok
+          </a>
+
+          <button class="btn ghost" id="copyLinkBtn" type="button">Copiar enlace del consultorio</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
